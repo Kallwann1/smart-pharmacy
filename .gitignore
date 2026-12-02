@@ -1,0 +1,20 @@
+# Java build output
+out/
+bin/
+*.class
+*.jar
+*.war
+
+# IDE & Editor files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS & Temp files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
